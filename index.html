@@ -1876,7 +1876,7 @@
   /* ---------------- config ---------------- */
   var LOCK_KEY = "lsd_app_unlocked_v1"; // khóa cũ (localStorage) - không dùng nữa, chỉ giữ để dọn dẹp cho thiết bị đã đăng nhập trước đây
   var SESSION_KEY = "lsd_session_v1";
-  var SESSION_MAX_MS = 120*60*1000; // tự động đăng xuất sau 120 phút
+  var SESSION_MAX_MS = Number.MAX_SAFE_INTEGER; // đăng nhập sinh viên đã được bỏ
   var LAST_STUDENT_KEY = "lsd_last_student_v1";
   var SUBMISSIONS_LOG_KEY = "lsd_submissions_log_v1";
 
@@ -1889,7 +1889,7 @@
   // Dán link "Web app" của Google Apps Script vào đây để mỗi lượt nộp bài tự động gửi
   // (Họ tên, MSSV, môn, điểm...) về một Google Sheet của giảng viên. Để trống ("") thì
   // tính năng này tắt hẳn, app vẫn hoạt động bình thường (chỉ ghi nhật ký trên máy như cũ).
-  var SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbxgkBFLfrGYkFTcEaEcNwuVbn8kK8zIKGz_Y8x4dWxqLzQR_JDdDsRrtDzRRx-kq8K4-g/exec";
+  var SHEET_WEBHOOK_URL = "";
 
   /* ---------------- khu vực giảng viên (bảng điều khiển riêng, tách khỏi màn hình SV) ----------------
      TEACHER_PASSWORD: mật khẩu để vào bảng điều khiển giảng viên (khác mật khẩu môn học của SV).
@@ -2386,7 +2386,6 @@
       };
       log.push(entry);
       saveLog(log);
-      sendResultToSheet(entry);
     }catch(e){}
   }
   // Gửi một lượt nộp bài về Google Sheet của giảng viên (nếu SHEET_WEBHOOK_URL đã cấu hình). Không chặn giao
@@ -3680,7 +3679,7 @@
     state.identity = null;
     clearSession();
     state.sessionExpired = reason || "expired";
-    state.view = "gate";
+    state.view = "subject";
     render();
   }
   function switchSubject(){
@@ -3827,7 +3826,7 @@
     ["tthcm","lsd"].forEach(function(key, idx){
       var cfg = SUBJECTS[key];
       grid.appendChild(el("button",{class:"chapter-card", onclick:function(){
-        state.subject = key; state.sessionExpired = null; state.view = "gate"; render();
+        state.subject = key; state.sessionExpired = null; saveSession(); state.view = "home"; render();
       }},[
         el("div",{class:"landing-card-num"},[ "0"+(idx+1) ]),
         el("h3",{},[cfg.pickerName]),
@@ -12010,9 +12009,9 @@
       return;
     }
     var tileW = 600, tileH = 260;
-    var g2 = '<text x="10" y="115" font-family="&apos;IBM Plex Mono&apos;, ui-monospace, monospace" font-size="14">'+wmEscXml(line2)+'</text>';
-    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="'+tileW+'" height="'+tileH+'">'
-      + '<g transform="rotate(-27 '+(tileW/2)+' '+(tileH/2)+')" fill="'+color+'" fill-opacity="0.6">'
+    var g2 = `<text x="10" y="115" font-family="&apos;IBM Plex Mono&apos;, ui-monospace, monospace" font-size="14">${wmEscXml(line2)}</text>`;
+    var svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${tileW}" height="${tileH}">`
+      + `<g transform="rotate(-27 ${tileW / 2} ${tileH / 2})" fill="${color}" fill-opacity="0.6">`
       + g2
       + '</g></svg>';
     var uri = "data:image/svg+xml;utf8," + encodeURIComponent(svg);
@@ -12051,16 +12050,7 @@
     c.querySelector("#sec-b").style.display = canResume ? "" : "none";
     c.classList.add("on");
   }
-  function secLeave(reason){
-    if(!guardOn()) return;
-    var c = secEnsureCover();
-    var wasOn = c.classList.contains("on");
-    if(!wasOn && secInQuiz()){
-      sec.away++; try{ sessionStorage.setItem("lsd_sec_away", String(sec.away)); }catch(e){}
-    }
-    if(sec.lockedAuto) return;
-    secPaint("Nội dung đã được ẩn", "Bạn vừa rời khỏi màn hình ôn tập (chuyển tab, mở ứng dụng khác, chụp/quay màn hình hoặc mở trợ lý). Để bảo vệ ngân hàng câu hỏi, nội dung chỉ hiển thị khi bạn đang tập trung vào ứng dụng.", true);
-  }
+  function secLeave(reason){}
   function secResume(){
     if(sec.lockedAuto || Date.now() < sec.holdUntil) return;
     if(sec.cover) sec.cover.classList.remove("on");
@@ -12295,8 +12285,8 @@
     var unlocked = existing && (Date.now() - existing.loginAt < SESSION_MAX_MS);
     if(existing) state.subject = existing.subject;
     state.sessionExpired = (existing && !unlocked) ? "timeout" : null;
-    if(existing && !unlocked) clearSession();
-    state.view = unlocked ? "home" : (existing ? "gate" : "subject");
+    if(existing && !unlocked) saveSession();
+    state.view = (unlocked || existing) ? "home" : "subject";
     startSessionWatchdog();
     render();
     if(resumeData && unlocked){ try{ resumeApply(resumeData); }catch(e){ resumeClear(); } }
