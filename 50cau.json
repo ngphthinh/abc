@@ -1,0 +1,652 @@
+[
+  {
+    "id": 10100,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, thành phần kinh tế nào là \"hình thức sở hữu của toàn dân, nó lãnh đạo nền kinh tế quốc dân và Nhà nước phải bảo đảm cho nó phát triển ưu tiên\"?",
+    "options": [
+      "Đảng đứng trên và chỉ đạo trực tiếp mọi hoạt động của các cơ quan Nhà nước",
+      "Đảng chỉ cần tuân thủ Hiến pháp, không cần chú trọng pháp luật",
+      "Đảng lãnh đạo, định hướng nhưng phải tuân thủ Hiến pháp, pháp luật, tôn trọng dân chủ",
+      "Đảng có quyền ưu tiên thay đổi luật khi cần thiết"
+    ],
+    "answer": 2,
+    "explain": "LƯU Ý: Sách in lệch – các lựa chọn không khớp với câu hỏi. Đáp án đúng cho câu hỏi là \"Kinh tế quốc doanh\"; với bộ lựa chọn đang in, sách khoanh C (Đảng lãnh đạo nhưng phải tuân thủ Hiến pháp, pháp luật)."
+  },
+  {
+    "id": 10101,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, kinh tế quốc doanh có vai trò như thế nào trong nền kinh tế quốc dân?",
+    "options": [
+      "Lãnh đạo",
+      "Dẫn dắt",
+      "Chi phối",
+      "Mở đường"
+    ],
+    "answer": 0,
+    "explain": "Kinh tế quốc doanh là hình thức sở hữu toàn dân, giữ vai trò lãnh đạo nền kinh tế quốc dân."
+  },
+  {
+    "id": 10102,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, Nhà nước phải đặc biệt \"khuyến khích, hướng dẫn, giúp đỡ\" thành phần kinh tế nào?",
+    "options": [
+      "Kinh tế quốc doanh",
+      "Kinh tế tư nhân",
+      "Kinh tế hợp tác xã",
+      "Kinh tế có vốn đầu tư nước ngoài"
+    ],
+    "answer": 2,
+    "explain": "Hồ Chí Minh xác định kinh tế hợp tác xã là hình thức sở hữu tập thể, Nhà nước cần đặc biệt khuyến khích, hướng dẫn, giúp đỡ."
+  },
+  {
+    "id": 10103,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, điều kiện cho Nhân dân tiến bộ là gì?",
+    "options": [
+      "Có kinh tế phát triển",
+      "Có văn hóa phát triển",
+      "Có kỹ nghệ phát triển",
+      "Có dân chủ được mở rộng"
+    ],
+    "answer": 1,
+    "explain": "Theo đáp án sách: văn hóa phát triển là điều kiện để Nhân dân tiến bộ."
+  },
+  {
+    "id": 10104,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, để phục vụ sự nghiệp cách mạng xã hội chủ nghĩa thì nền văn hóa phải:",
+    "options": [
+      "Xã hội chủ nghĩa về nội dung và dân tộc về hình thức",
+      "Tiên tiến, đậm đà bản sắc dân tộc",
+      "Giàu bản sắc dân tộc và sẵn sàng mở cửa hội nhập với thế giới",
+      "Hòa nhập chứ không hòa tan"
+    ],
+    "answer": 0,
+    "explain": "Hồ Chí Minh xác định nền văn hóa mới phải có nội dung xã hội chủ nghĩa và tính chất dân tộc."
+  },
+  {
+    "id": 10105,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, cơ sở, tiền đề để tiến lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "Kinh tế quốc doanh",
+      "Kinh tế hợp tác xã",
+      "Kinh tế tư nhân",
+      "Kinh tế và vấn đề đầu tư nước ngoài"
+    ],
+    "answer": 0,
+    "explain": "Kinh tế quốc doanh là nền tảng vật chất, cơ sở để tiến lên chủ nghĩa xã hội."
+  },
+  {
+    "id": 10106,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, điều kiện để đảm bảo cho độc lập dân tộc vững chắc là gì?",
+    "options": [
+      "Bạo lực cách mạng",
+      "Chủ nghĩa xã hội",
+      "Có sức mạnh đoàn kết của toàn dân",
+      "Có Đảng Cộng sản lãnh đạo"
+    ],
+    "answer": 1,
+    "explain": "Chủ nghĩa xã hội là điều kiện bảo đảm cho độc lập dân tộc vững chắc."
+  },
+  {
+    "id": 10107,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Liên hệ thực tiễn xây dựng chủ nghĩa xã hội ở Việt Nam, hãy chỉ rõ Đại hội nào của Đảng đã thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011)?",
+    "options": [
+      "Đại hội XIII (2021)",
+      "Đại hội VII (1991)",
+      "Đại hội II (1951)",
+      "Đại hội XI (2011)"
+    ],
+    "answer": 3,
+    "explain": "Cương lĩnh bổ sung, phát triển năm 2011 được Đại hội XI thông qua."
+  },
+  {
+    "id": 10108,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Điều kiện đặc biệt quan trọng trong vận dụng tư tưởng Hồ Chí Minh để giữ vững độc lập dân tộc, chủ quyền trên con đường xây dựng chủ nghĩa xã hội hiện nay là gì?",
+    "options": [
+      "Thúc đẩy công nghiệp hóa hiện đại hóa",
+      "Đẩy mạnh việc xây dựng Đảng trong sạch, vững mạnh",
+      "Mở rộng quan hệ hợp tác với các nước phát triển",
+      "Tập trung đào tạo nguồn nhân lực chất lượng cao"
+    ],
+    "answer": 1,
+    "explain": "Đảng trong sạch, vững mạnh là điều kiện tiên quyết để giữ vững độc lập dân tộc và chủ quyền."
+  },
+  {
+    "id": 10109,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Đặc điểm của hệ thống chính trị ở Việt Nam là:",
+    "options": [
+      "Tính nhất nguyên và tính thống nhất",
+      "Tính đa dạng và tính phổ biến",
+      "Tính nhất nguyên và tính khoa học",
+      "Tính giai cấp và tính xã hội"
+    ],
+    "answer": 0,
+    "explain": "Hệ thống chính trị Việt Nam mang tính nhất nguyên (một Đảng lãnh đạo) và tính thống nhất."
+  },
+  {
+    "id": 10110,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng quan điểm của Hồ Chí Minh về vai trò lãnh đạo của Đảng Cộng sản Việt Nam, anh/chị nhận định như thế nào về tầm quan trọng của việc giữ vững vai trò \"người cầm lái\" của Đảng trong bối cảnh hiện nay?",
+    "options": [
+      "Chỉ quan trọng trong giai đoạn cách mạng giải phóng dân tộc",
+      "Chỉ cần thiết khi đất nước đối mặt với khủng hoảng",
+      "Là điều kiện tiên quyết để giữ vững ổn định chính trị và định hướng phát triển đất nước",
+      "Phụ thuộc vào sự tín nhiệm của Nhân dân trong từng giai đoạn"
+    ],
+    "answer": 2,
+    "explain": "Vai trò lãnh đạo của Đảng là điều kiện tiên quyết để ổn định chính trị và định hướng phát triển ở mọi giai đoạn."
+  },
+  {
+    "id": 10111,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Trong tác phẩm Đường cách mệnh (1927), theo Hồ Chí Minh, bây giờ \"học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất\" là:",
+    "options": [
+      "Tư tưởng Hồ Chí Minh",
+      "Chủ nghĩa Tam dân",
+      "Chủ nghĩa Lênin",
+      "Chủ nghĩa yêu nước"
+    ],
+    "answer": 2,
+    "explain": "Đường cách mệnh: \"chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin\"."
+  },
+  {
+    "id": 10112,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Tác phẩm nào của Hồ Chí Minh viết: \"Đảng có vững, cách mệnh mới thành công, cũng như người cầm lái có vững thuyền mới chạy\"?",
+    "options": [
+      "Liên Xô vĩ đại (1951)",
+      "Di chúc (1969)",
+      "Sửa đổi lối làm việc (1947)",
+      "Đường cách mệnh (1927)"
+    ],
+    "answer": 3,
+    "explain": "Câu nói nằm trong Đường cách mệnh (1927), khẳng định vai trò lãnh đạo của Đảng."
+  },
+  {
+    "id": 10113,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Khẳng định Đảng Cộng sản \"như người cầm lái\" cho con thuyền là quan điểm nhất quán của Hồ Chí Minh về vấn đề nào sau đây?",
+    "options": [
+      "Bản chất của Đảng Cộng sản Việt Nam",
+      "Quy luật ra đời của Đảng Cộng sản Việt Nam",
+      "Vai trò lãnh đạo của Đảng Cộng sản Việt Nam",
+      "Chức năng và nhiệm vụ của Đảng Cộng sản Việt Nam"
+    ],
+    "answer": 2,
+    "explain": "Hình ảnh \"người cầm lái\" thể hiện vai trò lãnh đạo của Đảng đối với cách mạng."
+  },
+  {
+    "id": 10114,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Hồ Chí Minh đã vận dụng quan điểm nào của V.I. Lênin để thành lập Đảng Cộng sản Việt Nam vào năm 1930?",
+    "options": [
+      "Về lý luận cách mạng không ngừng",
+      "Về đảng kiểu mới của giai cấp tư sản",
+      "Về đảng kiểu mới của giai cấp nông dân",
+      "Về đảng kiểu mới của giai cấp vô sản"
+    ],
+    "answer": 3,
+    "explain": "Hồ Chí Minh vận dụng học thuyết của Lênin về đảng kiểu mới của giai cấp vô sản."
+  },
+  {
+    "id": 10115,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ thực tiễn xây dựng đất nước hiện nay, việc liên hệ với tư tưởng Hồ Chí Minh về \"Đảng ta là đạo đức, là văn minh\" đòi hỏi mỗi cán bộ, đảng viên phải:",
+    "options": [
+      "Quan tâm nhiều hơn đến lợi ích cá nhân",
+      "Luôn rèn luyện phẩm chất đạo đức, gương mẫu trong công việc và đời sống",
+      "Tăng cường kỷ luật trong nội bộ Đảng, không cần chú trọng đến mối quan hệ với Nhân dân",
+      "Đảm bảo hoàn thành chỉ tiêu phát triển kinh tế, không cần quan tâm nhiều đến văn hóa, xã hội"
+    ],
+    "answer": 1,
+    "explain": "Đảng đạo đức, văn minh đòi hỏi mỗi đảng viên rèn luyện đạo đức và gương mẫu trong công việc, đời sống."
+  },
+  {
+    "id": 10116,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Đánh giá về sự ra đời của Đảng, Hồ Chí Minh cho rằng Đảng Cộng sản Đông Dương ra đời là kết quả của sự kết hợp giữa những yếu tố nào?",
+    "options": [
+      "Chủ nghĩa Mã Khắc Tư với phong trào nông nhân",
+      "Chủ nghĩa Mác - Lênin kết hợp với phong trào công dân",
+      "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
+      "Chủ nghĩa Mác - Lênin kết hợp với phong trào công nhân và phong trào trí thức"
+    ],
+    "answer": 2,
+    "explain": "Hồ Chí Minh: Đảng ra đời là sự kết hợp chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước."
+  },
+  {
+    "id": 10117,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Yếu tố nào là sự phát hiện mới của Hồ Chí Minh khi nói về quy luật ra đời của Đảng Cộng sản Việt Nam?",
+    "options": [
+      "Phong trào nông dân",
+      "Chủ nghĩa Mác - Lênin",
+      "Phong trào công nhân",
+      "Phong trào yêu nước"
+    ],
+    "answer": 3,
+    "explain": "So với Lênin (chủ nghĩa Mác + phong trào công nhân), Hồ Chí Minh bổ sung yếu tố phong trào yêu nước."
+  },
+  {
+    "id": 10118,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Sự kết hợp giữa phong trào công nhân và phong trào yêu nước ở nước ta xuất phát chủ yếu từ mâu thuẫn nào?",
+    "options": [
+      "Mâu thuẫn giữa giai cấp địa chủ và giai cấp công nhân",
+      "Mâu thuẫn cơ bản giữa toàn thể Nhân dân Việt Nam với thực dân Pháp và chế độ phong kiến tay sai",
+      "Mâu thuẫn giữa giai cấp tư sản và giai cấp vô sản",
+      "Tất cả các đáp án đều đúng"
+    ],
+    "answer": 1,
+    "explain": "Hai phong trào kết hợp được vì cùng đối mặt mâu thuẫn cơ bản giữa dân tộc Việt Nam với thực dân Pháp và phong kiến tay sai."
+  },
+  {
+    "id": 10119,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Ở nước ta, phong trào công nhân kết hợp được với phong trào yêu nước vì đều có mục tiêu chung là gì?",
+    "options": [
+      "Chống chủ nghĩa tư bản",
+      "Giải phóng giai cấp mình",
+      "Chống áp bức, bóc lột",
+      "Giành độc lập, tự do cho dân tộc"
+    ],
+    "answer": 3,
+    "explain": "Mục tiêu chung của hai phong trào là giành độc lập, tự do cho dân tộc."
+  },
+  {
+    "id": 10120,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ thực tiễn Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX, hãy cho biết Đảng Cộng sản Việt Nam ra đời, tồn tại và phát triển xuất phát từ lý do cơ bản nào:",
+    "options": [
+      "Yêu cầu tất yếu của giai cấp nông dân từ đầu năm 1930 trở đi",
+      "Nhu cầu tất yếu của giai cấp vô sản từ đầu năm 1930 trở đi",
+      "Yêu cầu tất yếu của xã hội Việt Nam từ đầu năm 1930 trở đi",
+      "Tất cả các đáp án đều sai"
+    ],
+    "answer": 2,
+    "explain": "Giáo trình: Đảng ra đời, tồn tại và phát triển là do yêu cầu tất yếu của xã hội Việt Nam từ đầu năm 1930 trở đi. (Sách có khoanh D, nên đối chiếu lại.)"
+  },
+  {
+    "id": 10121,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng quan điểm \"Đảng đại diện cho lương tâm, trí tuệ, danh dự của dân tộc\", theo anh, chị trong thực tiễn hiện nay, Đảng cần ưu tiên điều gì?",
+    "options": [
+      "Tập trung phát triển kinh tế mà không cần quan tâm đến văn hóa, giáo dục",
+      "Gắn kết giữa phát triển kinh tế, văn hóa và giữ gìn bản sắc dân tộc",
+      "Tăng cường hội nhập quốc tế mà không cần chú trọng ý kiến Nhân dân",
+      "Đặt mục tiêu đạt thành tựu kinh tế lên hàng đầu"
+    ],
+    "answer": 1,
+    "explain": "Đảng đại diện cho lương tâm, trí tuệ, danh dự dân tộc phải gắn phát triển kinh tế với văn hóa và bản sắc dân tộc."
+  },
+  {
+    "id": 10122,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Luận điểm \"Đảng ta là đạo đức, là văn minh\" được Hồ Chí Minh khẳng định trong sự kiện nào dưới đây?",
+    "options": [
+      "Hội nghị trung ương chuẩn bị cho Đại hội II của Đảng (năm 1950)",
+      "Hội nghị thành lập Đảng (năm 1930)",
+      "Lễ kỷ niệm 30 năm ngày thành lập Đảng (năm 1960)",
+      "Lễ kỷ niệm 35 năm ngày thành lập Đảng (năm 1965)"
+    ],
+    "answer": 2,
+    "explain": "Luận điểm được nêu trong bài nói tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (1960)."
+  },
+  {
+    "id": 10123,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Để xây dựng \"Đảng ta là đạo đức, là văn minh\", Hồ Chí Minh chú trọng rèn luyện điều gì cho cán bộ, đảng viên?",
+    "options": [
+      "Thói quen",
+      "Tri thức",
+      "Kỹ năng",
+      "Đạo đức"
+    ],
+    "answer": 3,
+    "explain": "Hồ Chí Minh coi đạo đức là gốc của người cách mạng, nên chú trọng rèn luyện đạo đức cho đảng viên."
+  },
+  {
+    "id": 10124,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ nội dung tư tưởng Hồ Chí Minh về Đảng Cộng sản Việt Nam, hãy xác định: Đảng hoạt động vì lợi ích của ai?",
+    "options": [
+      "Của bản thân Đảng",
+      "Của dân tộc Việt Nam",
+      "Của giai cấp công nhân",
+      "Của công nhân, nông dân, trí thức"
+    ],
+    "answer": 1,
+    "explain": "Đảng không có lợi ích riêng; Đảng là Đảng của giai cấp công nhân, của Nhân dân lao động và của dân tộc Việt Nam."
+  },
+  {
+    "id": 10125,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ thực tiễn vai trò lãnh đạo của Đảng trong xây dựng đất nước hiện nay, việc giữ vững sự lãnh đạo toàn diện của Đảng cần được thực hiện bằng cách nào?",
+    "options": [
+      "Đặt lợi ích của người dân lên trên mọi cơ quan Nhà nước và pháp luật",
+      "Tập trung phát triển đội ngũ lãnh đạo mà không cần chú trọng đến Nhân dân",
+      "Kết hợp chặt chẽ giữa xây dựng Đảng trong sạch, vững mạnh và lắng nghe ý kiến Nhân dân",
+      "Tăng cường kiểm soát quyền lực mà không cần dân chủ hóa"
+    ],
+    "answer": 2,
+    "explain": "Giữ vững lãnh đạo bằng cách xây dựng Đảng trong sạch, vững mạnh đồng thời gắn bó, lắng nghe Nhân dân."
+  },
+  {
+    "id": 10126,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, bản chất Nhà nước Việt Nam mới mang bản chất của giai cấp nào?",
+    "options": [
+      "Nông nhân",
+      "Công nhân",
+      "Tư sản",
+      "Tiểu tư sản"
+    ],
+    "answer": 1,
+    "explain": "Nhà nước Việt Nam mới mang bản chất giai cấp công nhân, thống nhất với tính nhân dân và tính dân tộc."
+  },
+  {
+    "id": 10127,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, Nhà nước dân chủ dựa trên nền tảng của khối liên minh nào?",
+    "options": [
+      "Liên minh Công - Nông - Trí",
+      "Liên minh nông dân - công nhân",
+      "Liên minh công nhân - trí thức",
+      "Tất cả các đáp án đều đúng"
+    ],
+    "answer": 0,
+    "explain": "Nhà nước dân chủ dựa trên nền tảng liên minh công nhân – nông dân – trí thức."
+  },
+  {
+    "id": 10128,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, tất cả mọi quyền lực trong Nhà nước thuộc về ai?",
+    "options": [
+      "Thuộc về giai cấp nông dân",
+      "Thuộc về giai cấp công nhân",
+      "Thuộc về Nhân dân",
+      "Thuộc về cán bộ và đảng viên"
+    ],
+    "answer": 2,
+    "explain": "Hiến pháp 1946: \"Tất cả quyền bính trong nước là của toàn thể Nhân dân Việt Nam\"."
+  },
+  {
+    "id": 10129,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Sự nghiệp chính của Nhà nước Việt Nam được Hồ Chí Minh và Đảng xác định là gì?",
+    "options": [
+      "Thực hiện đánh đổ chủ nghĩa thực dân, phong kiến đi lên chủ nghĩa cộng sản",
+      "Dân tộc giàu mạnh và hùng cường",
+      "Quá độ lên chủ nghĩa xã hội và đi đến chủ nghĩa cộng sản",
+      "Nhà nước thuộc về Nhân dân"
+    ],
+    "answer": 2,
+    "explain": "Sự nghiệp chính của Nhà nước là đưa đất nước quá độ lên chủ nghĩa xã hội, tiến tới chủ nghĩa cộng sản."
+  },
+  {
+    "id": 10130,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh trong thực tiễn đấu tranh phòng, chống tham nhũng hiện nay, mỗi đảng viên cần phải:",
+    "options": [
+      "Đảm bảo hoàn thành chỉ tiêu công việc, không cần công khai tài sản",
+      "Thực hiện nhiệm vụ chính trị nhưng hạn chế tiếp xúc với người dân",
+      "Gương mẫu trong giữ gìn phẩm chất đạo đức, liêm chính và công khai, minh bạch",
+      "Chỉ giám sát lẫn nhau trong nội bộ, không cần quan tâm đến sự giám sát của Nhân dân"
+    ],
+    "answer": 2,
+    "explain": "Phòng, chống tham nhũng đòi hỏi đảng viên gương mẫu, liêm chính, công khai, minh bạch."
+  },
+  {
+    "id": 10131,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, trong Nhà nước dân chủ, Nhân dân thực thi quyền lực thông qua bao nhiêu hình thức dân chủ?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 0,
+    "explain": "Hai hình thức: dân chủ trực tiếp và dân chủ gián tiếp (đại diện)."
+  },
+  {
+    "id": 10132,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, trong hình thức dân chủ gián tiếp, quyền lực của Nhà nước từ đâu mà có?",
+    "options": [
+      "Là \"thừa ủy quyền\" của giai cấp công nhân ủy thác cho",
+      "Là \"thừa ủy quyền\" của Nhân dân hay do Nhân dân ủy thác",
+      "Là \"thừa ủy quyền\" của các tầng lớp tiểu tư sản ủy thác",
+      "Là \"thừa ủy quyền\" của giai cấp công nhân ủy thác"
+    ],
+    "answer": 1,
+    "explain": "Quyền lực Nhà nước là quyền lực được Nhân dân ủy thác (\"thừa ủy quyền\" của Nhân dân)."
+  },
+  {
+    "id": 10133,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo anh, chị, việc vận dụng nguyên tắc \"tự phê bình và phê bình\" trong công tác cán bộ hiện nay cần lưu ý điều gì?",
+    "options": [
+      "Chỉ áp dụng trong các kỳ đại hội Đảng",
+      "Nhấn mạnh vào chỉ trích cá nhân để làm gương",
+      "Đảm bảo phê bình mang tính xây dựng và tôn trọng lẫn nhau",
+      "Giới hạn việc phê bình trong phạm vi các lãnh đạo cấp cao"
+    ],
+    "answer": 2,
+    "explain": "Phê bình phải trung thực, xây dựng, \"có tình đồng chí thương yêu lẫn nhau\"."
+  },
+  {
+    "id": 10134,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Trong thực tiễn xây dựng tổ chức Đảng tại cơ sở, làm thế nào để đảm bảo nguyên tắc \"tập thể lãnh đạo, cá nhân phụ trách\"?",
+    "options": [
+      "Mọi quyết định đều được đưa ra dựa trên ý kiến của cá nhân lãnh đạo",
+      "Cá nhân chịu trách nhiệm sau khi đã có ý kiến thảo luận từ tập thể",
+      "Mọi quyết định đều phải thông qua biểu quyết của tập thể",
+      "Tập thể lãnh đạo và cá nhân phụ trách được thực hiện độc lập với nhau"
+    ],
+    "answer": 1,
+    "explain": "Tập thể bàn bạc, quyết định; cá nhân được giao chịu trách nhiệm tổ chức thực hiện."
+  },
+  {
+    "id": 10135,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh về \"phê bình và tự phê bình\", anh, chị sẽ làm gì để đảm bảo tinh thần phê bình và tự phê bình trong tổ chức của mình?",
+    "options": [
+      "Phê bình công khai và triệt để mọi sai phạm của đồng nghiệp",
+      "Đề xuất tổ chức các buổi sinh hoạt định kỳ với nội dung phê bình và tự phê bình thực chất",
+      "Tập trung vào khen thưởng, giảm bớt việc phê bình để giữ tinh thần đoàn kết",
+      "Thực hiện phê bình bí mật để tránh mâu thuẫn cá nhân"
+    ],
+    "answer": 1,
+    "explain": "Phê bình và tự phê bình phải được tiến hành thường xuyên, thực chất qua sinh hoạt tổ chức."
+  },
+  {
+    "id": 10136,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, Nhà nước do Nhân dân có nghĩa là gì?",
+    "options": [
+      "Dân là chủ",
+      "Dân làm chủ",
+      "Dân là đầy tớ",
+      "Dân là người lãnh đạo"
+    ],
+    "answer": 1,
+    "explain": "Nhà nước \"của dân\" – dân là chủ; Nhà nước \"do dân\" – dân làm chủ (dân tổ chức, xây dựng, giám sát Nhà nước)."
+  },
+  {
+    "id": 10137,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, trong Nhà nước vì Nhân dân, cán bộ có vị trí, vai trò như thế nào?",
+    "options": [
+      "Cán bộ vừa là đầy tớ vừa là người có quyền cao chức trọng",
+      "Cán bộ vừa là đầy tớ vừa là người lãnh đạo Nhân dân",
+      "Cán bộ vừa là người lãnh đạo vừa là người làm chủ xã hội",
+      "Cán bộ vừa là người lãnh đạo vừa là người đấu tranh vì lợi ích lâu dài của Nhân dân"
+    ],
+    "answer": 1,
+    "explain": "Hồ Chí Minh: cán bộ vừa là đầy tớ, vừa là người lãnh đạo của Nhân dân."
+  },
+  {
+    "id": 10138,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ thực tiễn xây dựng Nhà nước Việt Nam hiện nay, theo anh, chị, làm thế nào để Nhân dân có thể giám sát và kiểm soát hoạt động của Nhà nước theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      "Tham gia các hội nghị quốc tế về quản trị Nhà nước",
+      "Bầu cử, phê bình và yêu cầu bãi miễn các đại biểu không đủ năng lực",
+      "Tự mình xây dựng các chính sách thay thế cơ quan Nhà nước",
+      "Thành lập các tổ chức phi chính phủ để giám sát chính quyền"
+    ],
+    "answer": 1,
+    "explain": "Nhân dân có quyền bầu, kiểm soát, phê bình và bãi miễn đại biểu không xứng đáng."
+  },
+  {
+    "id": 10139,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh để xây dựng Nhà nước pháp quyền ở Việt Nam hiện nay, điều kiện tiên quyết là gì?",
+    "options": [
+      "Tăng cường quyền lực tuyệt đối của các lãnh đạo",
+      "Xây dựng và thực hiện một hệ thống pháp luật dân chủ, minh bạch",
+      "Dựa hoàn toàn vào các quyết định hành chính",
+      "Ưu tiên các giá trị kinh tế hơn các giá trị pháp lý"
+    ],
+    "answer": 1,
+    "explain": "Nhà nước pháp quyền phải quản lý xã hội bằng hệ thống pháp luật dân chủ, minh bạch."
+  },
+  {
+    "id": 10140,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc có ý nghĩa như thế nào đối với cách mạng Việt Nam?",
+    "options": [
+      "Chiến lược trước mắt, tạm thời",
+      "Sách lược trước mắt, tạm thời",
+      "Chiến lược lâu dài, nhất quán",
+      "Thủ đoạn chính trị"
+    ],
+    "answer": 2,
+    "explain": "Đại đoàn kết toàn dân tộc là vấn đề chiến lược, lâu dài, nhất quán của cách mạng Việt Nam."
+  },
+  {
+    "id": 10141,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Điền vào chỗ trống để hoàn thành quan điểm sau của Hồ Chí Minh: \"Đoàn kết là (...) của chúng ta\".",
+    "options": [
+      "sức mạnh",
+      "then chốt",
+      "yếu tố quyết định",
+      "thắng lợi"
+    ],
+    "answer": 0,
+    "explain": "Hồ Chí Minh: \"Đoàn kết là sức mạnh của chúng ta\"."
+  },
+  {
+    "id": 10142,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc không những là khẩu hiệu chiến lược, mà còn được xác định là gì?",
+    "options": [
+      "Đường lối chiến lược của cách mạng",
+      "Mục tiêu lâu dài của cách mạng",
+      "Mục tiêu trước mắt của cách mạng",
+      "Nhiệm vụ chủ yếu lâu dài"
+    ],
+    "answer": 1,
+    "explain": "Đại đoàn kết toàn dân tộc vừa là khẩu hiệu chiến lược, vừa là mục tiêu lâu dài của cách mạng."
+  },
+  {
+    "id": 10143,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ thực tiễn bối cảnh cách mạng công nghiệp lần thứ tư, giải pháp hiệu quả nào góp phần hình thành một nền đạo đức mới hiện nay?",
+    "options": [
+      "Phát huy tinh thần tự học và sáng tạo trong ứng dụng công nghệ",
+      "Đẩy mạnh giáo dục đạo đức gắn với phát triển kinh tế tri thức",
+      "Xây dựng môi trường làm việc linh hoạt cho các thế hệ lao động trẻ",
+      "Khuyến khích sử dụng công nghệ để thúc đẩy giao tiếp xã hội"
+    ],
+    "answer": 1,
+    "explain": "Xây dựng nền đạo đức mới cần gắn giáo dục đạo đức với phát triển kinh tế tri thức."
+  },
+  {
+    "id": 10144,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh về đoàn kết quốc tế, tháng 10/2024, Việt Nam đã nâng cấp \"quan hệ đối tác chiến lược toàn diện\" với quốc gia nào trên thế giới?",
+    "options": [
+      "Trung Quốc",
+      "Hoa Kỳ",
+      "Pháp",
+      "Malaysia"
+    ],
+    "answer": 2,
+    "explain": "Tháng 10/2024, Việt Nam và Pháp nâng cấp quan hệ lên Đối tác chiến lược toàn diện."
+  },
+  {
+    "id": 10145,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Từ yêu cầu thực tiễn của đường lối đối ngoại, Việt Nam đã nâng cấp \"quan hệ đối tác chiến lược toàn diện\" với quốc gia nào vào tháng 11/2023?",
+    "options": [
+      "Nhật Bản",
+      "Australia",
+      "Hàn Quốc",
+      "Ấn Độ"
+    ],
+    "answer": 0,
+    "explain": "Tháng 11/2023, Việt Nam và Nhật Bản nâng cấp quan hệ lên Đối tác chiến lược toàn diện."
+  },
+  {
+    "id": 10146,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng nội dung về mối quan hệ của văn hóa với chính trị và kinh tế theo tư tưởng Hồ Chí Minh, đâu là yếu tố cần thiết để nâng cao chất lượng hệ thống chính trị?",
+    "options": [
+      "Mở rộng ngành công nghiệp văn hóa kết hợp với hội nhập toàn cầu",
+      "Xây dựng văn hóa trong Đảng và các cơ quan Nhà nước",
+      "Thúc đẩy các chính sách kinh tế thị trường tự do",
+      "Đổi mới toàn diện hệ thống giáo dục"
+    ],
+    "answer": 1,
+    "explain": "Văn hóa phải ở trong chính trị: xây dựng văn hóa trong Đảng và bộ máy Nhà nước giúp nâng cao chất lượng hệ thống chính trị."
+  },
+  {
+    "id": 10147,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Thực hiện theo quan điểm Hồ Chí Minh về chủ nghĩa xã hội, hãy chỉ rõ việc ngăn chặn những biểu hiện \"tự diễn biến\", \"tự chuyển hóa\" trong nội bộ Đảng có ý nghĩa như thế nào đối với sự nghiệp xây dựng đất nước hiện nay?",
+    "options": [
+      "Khơi dậy sức mạnh kinh tế tư nhân",
+      "Đảm bảo Đảng giữ vai trò lãnh đạo và thực hiện nhiệm vụ cầm quyền",
+      "Tăng cường hội nhập sâu rộng trong bối cảnh cách mạng công nghiệp",
+      "Cải thiện trình độ chuyên môn cho đội ngũ cán bộ lãnh đạo"
+    ],
+    "answer": 1,
+    "explain": "Ngăn chặn \"tự diễn biến\", \"tự chuyển hóa\" là để Đảng giữ vững vai trò lãnh đạo và năng lực cầm quyền."
+  },
+  {
+    "id": 10148,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh trong việc củng cố khối đại đoàn kết toàn dân tộc hiện nay, cần thực hiện vấn đề nào?",
+    "options": [
+      "Thắt chặt kỷ luật và quản lý chặt chẽ",
+      "Đặt lợi ích cá nhân lên hàng đầu và tôn trọng lợi ích chính đáng của các tầng lớp Nhân dân",
+      "Lấy lợi ích tối cao của dân tộc và lợi ích căn bản của Nhân dân lao động làm mục tiêu phấn đấu",
+      "Tất cả các phương án đều đúng"
+    ],
+    "answer": 2,
+    "explain": "Đại đoàn kết phải lấy lợi ích tối cao của dân tộc và lợi ích căn bản của Nhân dân lao động làm điểm quy tụ."
+  },
+  {
+    "id": 10149,
+    "section": "Tư tưởng Hồ Chí Minh",
+    "q": "Vận dụng tư tưởng Hồ Chí Minh về \"sứ mệnh\" của thanh niên trong tiến trình cách mạng, nội dung nào sau đây phù hợp để tăng cường ý thức trách nhiệm của sinh viên?",
+    "options": [
+      "Thúc đẩy sinh viên tham gia các phong trào xã hội tự phát",
+      "Giáo dục tinh thần yêu nước và trách nhiệm với cộng đồng",
+      "Hỗ trợ tài chính cho sinh viên gặp khó khăn trong học tập",
+      "Đẩy mạnh phong trào khởi nghiệp trong các trường đại học"
+    ],
+    "answer": 1,
+    "explain": "Hồ Chí Minh coi trọng giáo dục lý tưởng, lòng yêu nước và trách nhiệm xã hội cho thanh niên."
+  }
+]
