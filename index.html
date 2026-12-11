@@ -3935,6 +3935,8 @@
 
   /* ---------------- thông tin sinh viên (trước mỗi lần làm bài) ---------------- */
   function goIdentity(label, onConfirm, onBack, kind){
+    var known = studentKnown();
+    if(known){ if(onConfirm) onConfirm(known); return; }
     state.identity = {label:label, onConfirm:onConfirm, onBack:onBack, kind:kind||""};
     state.view = "identity";
     render();
@@ -11798,6 +11800,7 @@
       optsWrap.appendChild(btn);
     });
     qcard.appendChild(optsWrap);
+    qcard.appendChild(el("p",{class:"quiz-keyhint", style:"margin:8px 0 0;text-align:center;color:var(--muted);font-size:13px;"},["Bàn phím: A–D hoặc 1–4 để chọn · Enter/→ câu tiếp · ← câu trước"]));
 
     if(revealed){
       qcard.appendChild(el("div",{class:"explain"},[q.explain]));
@@ -11887,6 +11890,35 @@
     s.idx = i;
     render();
   }
+
+  document.addEventListener("keydown", function(ev){
+    if(state.view !== "quiz" || !state.session || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    var target = ev.target || {};
+    var tag = (target.tagName || "").toUpperCase();
+    if(tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || target.isContentEditable) return;
+    var active = document.activeElement;
+    if(active && active.closest && active.closest("button") && !active.closest(".q-card")) return;
+    var s = state.session;
+    var key = String(ev.key || "").toLowerCase();
+    var choices = "abcd".indexOf(key);
+    if(choices < 0) choices = "1234".indexOf(key);
+    if(choices >= 0 && choices < s.questions[s.idx].options.length){
+      ev.preventDefault();
+      selectAnswer(choices);
+      return;
+    }
+    if(key === "arrowleft"){
+      ev.preventDefault();
+      goTo(s.idx - 1);
+    } else if(key === "enter" || key === "arrowright"){
+      if(s.mode === "practice" && !s.revealed[s.idx]) return;
+      ev.preventDefault();
+      if(s.idx === s.questions.length - 1){
+        if(s.mode === "exam") finishExam();
+        else finishPractice();
+      } else goTo(s.idx + 1);
+    }
+  });
 
   /* ---------------- results ---------------- */
   function renderResults(){
